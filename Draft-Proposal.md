@@ -23,6 +23,10 @@ For this project, our research will be centered around a prominent water source 
 
 _For this project, our research will center around a prominent water source near one of our team members: The Hudson river. There are several datasets available for the Hudson River, but we decided to look at the data over the past twenty years at a particular monitoring station: Tivoli Bay South. The datasets can be found at https://hrnerr.org/research-monitoring/monitoring/ and our selected data sets are stored at our [Github Repo](https://github.com/oroconnor/CS345-Project). From the available data, we are given three types: The water data, the weather data, and the nutrient data. Each set has its own parameters, and will need to be organized and combined by the team._
 
+_We are focused on trying to predict certain variables of interest using classification algorithms. Our first look will be at chlorophyll fluoresence, though there may not be enough historical data on that variable. Alternative target variables include turbidity or dissolved oxygen. The target variables are reported using continuous data, but will be converted to labels appropriate for classification. For example, is "chlorophyll fluoresence" over a certain threshold?_
+
+_We will explore both kNN and SVM model options, and consider alternatives for hyperparameters, data transformation, and feature selection/compression to improve our prediction model's accuracy and precision._
+
 
 ## Timeline:
 Our understanding is the final project will be due on Thursday or Friday of the last week of class, or December 7th or 8th. 
